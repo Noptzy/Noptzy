@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:22d3ee&height=200&section=header&text=Noptzy&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=Fullstack%20Developer%20from%20Indonesia&descAlignY=56&descSize=18" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:22d3ee&height=160&section=header" width="100%" alt="banner" />
+
+# Noptzy
+
+### Fullstack Developer from Indonesia 🇮🇩
 
 **TypeScript · React · Hono · Laravel**
 
