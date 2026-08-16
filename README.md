@@ -113,7 +113,7 @@ React 19 + TanStack Router SPA on the other, all shipped in Docker.
 
 <br /><br />
 
-<img width="49%" src="https://streak-stats.demolab.com?user=Noptzy&hide_border=true&background=0d1117&stroke=30363d&ring=8b5cf6&fire=22d3ee&currStreakLabel=8b5cf6&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
+<img width="49%" src="https://streak-stats.demolab.com?user=Noptzy&disable_animations=true&hide_border=true&background=0d1117&stroke=30363d&ring=8b5cf6&fire=22d3ee&currStreakLabel=8b5cf6&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Noptzy&theme=github_dark&utcOffset=7" alt="productive time" />
 
 <br /><br />
