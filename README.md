@@ -99,20 +99,22 @@ React 19 + TanStack Router SPA on the other, all shipped in Docker.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Noptzy&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&icon_color=22d3ee&ring_color=8b5cf6" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Noptzy&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9" alt="top languages" />
+<img width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Noptzy&theme=github_dark" alt="profile summary" />
 
 <br /><br />
 
-<img height="165" src="https://streak-stats.demolab.com?user=Noptzy&hide_border=true&background=0d1117&stroke=30363d&ring=8b5cf6&fire=22d3ee&currStreakLabel=8b5cf6&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Noptzy&theme=github_dark" alt="repos per language" />
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Noptzy&theme=github_dark" alt="most commit language" />
+<img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Noptzy&theme=github_dark" alt="stats" />
 
 <br /><br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=Noptzy&theme=darkhub&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" alt="trophies" width="95%" />
+<img width="49%" src="https://streak-stats.demolab.com?user=Noptzy&hide_border=true&background=0d1117&stroke=30363d&ring=8b5cf6&fire=22d3ee&currStreakLabel=8b5cf6&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Noptzy&theme=github_dark&utcOffset=7" alt="productive time" />
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Noptzy&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true" alt="activity graph" width="95%" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Noptzy&bg_color=0d1117&color=c9d1d9&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true" alt="activity graph" />
 
 </div>
 
@@ -120,31 +122,87 @@ React 19 + TanStack Router SPA on the other, all shipped in Docker.
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/Noptzy/Interviewed">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Noptzy&repo=Interviewed&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&icon_color=22d3ee" alt="Interviewed" />
-</a>
-<a href="https://github.com/Noptzy/strokecareai">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Noptzy&repo=strokecareai&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&icon_color=22d3ee" alt="strokecareai" />
-</a>
-<a href="https://github.com/Noptzy/PEJAMAS">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Noptzy&repo=PEJAMAS&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&icon_color=22d3ee" alt="PEJAMAS" />
-</a>
-<a href="https://github.com/Noptzy/E-Tol-RFID">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Noptzy&repo=E-Tol-RFID&hide_border=true&bg_color=0d1117&title_color=8b5cf6&text_color=c9d1d9&icon_color=22d3ee" alt="E-Tol-RFID" />
-</a>
+### 🤖 [Interviewed](https://github.com/Noptzy/Interviewed)
 
-</div>
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| **[Interviewed](https://github.com/Noptzy/Interviewed)** | `TypeScript` `Java` `Docker` | AI recruitment simulator — CV & LinkedIn analysis, AI interviewer, and job recommendations |
-| **[strokecareai](https://github.com/Noptzy/strokecareai)** | `Hono` `Drizzle` `React 19` | Health-focused AI app built on a moon + pnpm monorepo |
-| **[PEJAMAS](https://github.com/Noptzy/PEJAMAS)** | `Laravel` `Blade` | *PEngaduan JAlan MASyarakat* — public road-damage reporting platform |
-| **[CVHS](https://github.com/Noptzy/CVHS)** | `Laravel` `Computer Vision` | Smart-home control for deaf users — operate lights with hand gestures |
-| **[E-Tol-RFID](https://github.com/Noptzy/E-Tol-RFID)** | `ESP8266` `RFID-RC522` `Laravel` | IoT toll-gate simulation with RFID cards and an SG90 servo barrier |
-| **[Laravel-FilmFenzy-TMDB](https://github.com/Noptzy/Laravel-FilmFenzy-TMDB)** | `Laravel 10` `Vite` `Tailwind` | Movie discovery app powered by the TMDb REST API |
+AI recruitment simulator — analyses your CV and LinkedIn,
+runs a short interview with an AI recruiter, then recommends
+matching job openings scraped via Apify.
+
+</td>
+<td width="50%" valign="top">
+
+### 🩺 [strokecareai](https://github.com/Noptzy/strokecareai)
+
+![Hono](https://img.shields.io/badge/-Hono-E36002?style=flat-square&logo=hono&logoColor=white)
+![Drizzle](https://img.shields.io/badge/-Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black)
+![React](https://img.shields.io/badge/-React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+
+Health-focused AI application on a moon + pnpm monorepo —
+Hono/oRPC API with Drizzle and Postgres, TanStack Router SPA,
+fully containerised.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛣️ [PEJAMAS](https://github.com/Noptzy/PEJAMAS) ⭐2
+
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Blade](https://img.shields.io/badge/-Blade-F7523F?style=flat-square&logo=laravel&logoColor=white)
+
+*PEngaduan JAlan MASyarakat* — a civic platform where citizens
+report damaged roads and track how each complaint is handled.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤟 [CVHS](https://github.com/Noptzy/CVHS)
+
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![OpenCV](https://img.shields.io/badge/-Computer_Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+Computer Vision for Hearing Solution — a smart-home dashboard
+for deaf users that turns lights on and off from hand gestures
+alone, no voice commands needed.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚗 [E-Tol-RFID](https://github.com/Noptzy/E-Tol-RFID) ⭐2
+
+![Arduino](https://img.shields.io/badge/-ESP8266-00979D?style=flat-square&logo=arduino&logoColor=white)
+![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+IoT toll-gate simulation — NodeMCU ESP8266 with an RFID-RC522
+reader and SG90 servo barrier, with balances and transaction
+logs managed from a Laravel dashboard.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎬 [FilmFenzy](https://github.com/Noptzy/Laravel-FilmFenzy-TMDB)
+
+![Laravel](https://img.shields.io/badge/-Laravel_10-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+Movie discovery app for popular and top-rated films, powered by
+the TMDb REST API with a Vite + Tailwind front end.
+
+</td>
+</tr>
+</table>
 
 <br />
 
