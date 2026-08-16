@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:22d3ee&height=200&section=header&text=Noptzy&fontColor=ffffff&fontSize=72&fontAlignY=34&animation=fadeIn&desc=Fullstack%20Developer%20from%20Indonesia&descAlignY=54&descSize=16" width="100%" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:8b5cf6,100:22d3ee&height=200&section=header&text=Noptzy&fontColor=ffffff&fontSize=72&fontAlignY=36&desc=Fullstack%20Developer%20from%20Indonesia&descAlignY=56&descSize=18" width="100%" alt="banner" />
 
-<a href="https://noptzy.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=620&height=45&lines=Fullstack+Developer+from+Indonesia;TypeScript+%7C+React+%7C+Hono+%7C+Laravel;Monorepos%2C+clean+architecture%2C+good+DX;Currently+building+AI-powered+products" alt="typing" />
-</a>
+**TypeScript · React · Hono · Laravel**
+
+*Monorepos, clean architecture, and good DX — currently building AI-powered products.*
 
 <br />
 
