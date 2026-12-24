@@ -1,9 +1,11 @@
+<p>
 <a href="https://noptzy.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
     <img src="assets/banner-light.svg" width="100%" alt="Hi, I'm Tegar. I build software. Behind the text, a year of my GitHub contributions drawn as one block per day.">
   </picture>
 </a>
+</p>
 
 I'm Tegar Dinar Harsya Ibrahim, a backend developer at Perfect10 in Bandung, Indonesia. I build the parts of an app you don't see, like logins and data. I also study Computer Science at STMIK Mardira Indonesia.
 
@@ -44,12 +46,14 @@ I'm Tegar Dinar Harsya Ibrahim, a backend developer at Perfect10 in Bandung, Ind
 
 ## My own app
 
+<p>
 <a href="https://github.com/Noptzy/kolektaku-mobile">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/kolektaku-dark.webp">
     <img src="assets/kolektaku-light.webp" width="100%" alt="Three screens of Kolektaku, an Android app for anime, comics and novels">
   </picture>
 </a>
+</p>
 
 I make [Kolektaku](https://github.com/Noptzy/kolektaku-mobile) on my own, with Flutter for the screens and Rust for the core. It translates foreign subtitles and novel text, saves episodes for offline watching, and runs on the phone with no server of its own. You can [download the latest version](https://github.com/Noptzy/kolektaku-mobile/releases/latest).
 
